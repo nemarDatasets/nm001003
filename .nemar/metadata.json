@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Natraj, Nikhilesh": {},
+    "NIH": {},
+    "Ganguly, Karunesh": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.48324/dandi.001535/0.250714.1218",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cell.2025.02.001",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001003",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001003",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "4.79 GB (9 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Intracranial EEG (ECoG) recordings from the BRAVO (BCI for Restoration of Arm and Voice) clinical trial (NCT03698149), in which a brain-computer interface was used for imagined arm movements. The data accompany a study of how representational plasticity of simple imagined movements can be sampled across days to support long-term neuroprosthetic control. This is a BIDS-formatted version of DANDI Archive dandiset 001535.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "neuroprosthetics"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "neural plasticity"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "electrocorticography"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institutes of Health"
+    }
+  ],
+  "source_hash": "a1e11cd0b2d2649d7e4c6d2b010bb2462d1afecf0a4f3c967acfd2be273151ec"
+}
