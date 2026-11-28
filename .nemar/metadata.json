@@ -1,17 +1,43 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
+  "description": "Long-term electrocorticographic (ECoG) neural features recorded from a tetraplegic participant using a 128-channel grid over contralateral sensorimotor cortex during contextual brain-computer interface control. The participant attempted movements toward seven directional targets in 3D space. The derivative dataset contains 9737 variable-length trials of high gamma amplitude and low-frequency motor cortical potential features, downsampled to 100 Hz, in a single NWB file. It is intended for developing and testing BCI decoding architectures.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Natraj, Nikhilesh": {},
     "NIH": {},
     "Ganguly, Karunesh": {}
   },
-  "related_identifiers": [
+  "keywords": [
     {
-      "identifier": "10.48324/dandi.001535/0.250714.1218",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "term": "ECoG"
     },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "neuroprosthetic control"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "tetraplegia"
+    },
+    {
+      "term": "sensorimotor cortex"
+    },
+    {
+      "term": "neural decoding"
+    },
+    {
+      "term": "high gamma"
+    }
+  ],
+  "related_identifiers": [
     {
       "identifier": "10.1016/j.cell.2025.02.001",
       "identifier_type": "DOI",
@@ -26,60 +52,35 @@
       "identifier": "https://nemar.org/dataset/nm001003",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "4.79 GB (9 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "Intracranial EEG (ECoG) recordings from the BRAVO (BCI for Restoration of Arm and Voice) clinical trial (NCT03698149), in which a brain-computer interface was used for imagined arm movements. The data accompany a study of how representational plasticity of simple imagined movements can be sampled across days to support long-term neuroprosthetic control. This is a BIDS-formatted version of DANDI Archive dandiset 001535.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "neuroprosthetics"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "neural plasticity"
-    },
-    {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "ECoG"
-    },
-    {
-      "term": "electrocorticography"
+      "identifier": "10.48324/dandi.001535/0.260608.0617",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
     {
       "funder_name": "National Institutes of Health"
+    },
+    {
+      "funder_name": "NIH"
     }
   ],
-  "source_hash": "a1e11cd0b2d2649d7e4c6d2b010bb2462d1afecf0a4f3c967acfd2be273151ec"
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "4.79 GB (9 files)"
+  ],
+  "formats": [
+    ".json",
+    ".nwb",
+    ".tsv",
+    ".yml"
+  ],
+  "methods_description": "Neural features combine high gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled from 1 kHz to 100 Hz. The authors collated variable-length training trials into one NWB file. Each trial is a separate TimeSeries with 256 feature columns. The trial table labels targets and robot or virtual control. The NWB file is included byte-identical to the DANDI source asset.",
+  "source_hash": "17a731a2757f50de00f510a82a04db6b4c190be3957bcd42b5e494a691556692"
 }
