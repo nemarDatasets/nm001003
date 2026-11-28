@@ -1,0 +1,26 @@
+{
+  "TaskName": "bci",
+  "TaskDescription": "Long-term electrocorticographic (ECoG) training data during contextual brain computer interface (BCI) control in a tetraplegic human participant. The data uploaded represent long-term recordings from a 128 channel ECoG grid over contralateral sensorimotor cortex when trying to access directions in 3D space (6 axial directions plus 1 for the origin for a total of 7 directional targets). Data from individual variable length training trials from these long-term recordings have been collated and uploaded for the development and testing of novel BCI decoding architectures. (DANDI 001535)",
+  "InstitutionName": "UCSF",
+  "Manufacturer": "n/a",
+  "SamplingFrequency": 100,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "FeatureExtraction": {
+      "description": "The neural features are a combination of high gamma amplitude activity (70-150Hz) and low-frequency motor cortical potentials (<25Hz), down sampled from the original 1KhZ sampling rate to 100Hz. (DANDI 001535). Computed by the original authors; not raw voltage."
+    }
+  },
+  "HardwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingType": "epoched",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 256,
+  "TriggerChannelCount": 0,
+  "SignalType": "derived: 256 neural feature columns per time sample (source unit 'arbitrary'). The source record states a 128 channel grid and two feature types but does not document the column order.",
+  "EpochDescription": "variable: 9737 separate trials of 180-1109 samples at 100 Hz (median 520); each trial is its own NWB TimeSeries acquisition/trial_<n>"
+}

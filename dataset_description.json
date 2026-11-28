@@ -1,26 +1,36 @@
 {
   "Name": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "Authors": [
     "Natraj, Nikhilesh",
-    "NIH",
     "Ganguly, Karunesh"
   ],
-  "EthicsApprovals": [
-    "Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (pmc_html:PMC11932800 (doi:10.1016/j.cell.2025.02.001))"
+  "GeneratedBy": [
+    {
+      "Name": "Original authors' feature extraction",
+      "Description": "The neural features are a combination of high gamma amplitude activity (70-150Hz) and low-frequency motor cortical potentials (<25Hz), down sampled from the original 1KhZ sampling rate to 100Hz. (DANDI 001535). Variable-length training trials were collated by the authors into one NWB file."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "No signal processing and no re-encoding: the NWB file published on DANDI is included byte-identical (sha256 91f19ba780f0f72c9b0ee4304902f9c2399ec53a162599d87decfd0fc7506575)."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://dandiarchive.org/dandiset/001535/0.260608.0617",
+      "DOI": "doi:10.48324/dandi.001535/0.260608.0617",
+      "Version": "0.260608.0617"
+    }
   ],
   "ReferencesAndLinks": [
     "https://dandiarchive.org/dandiset/001535/0.260608.0617",
     "https://doi.org/10.1016/j.cell.2025.02.001"
   ],
-  "SourceDatasets": [
-    {
-      "URL": "https://dandiarchive.org/dandiset/001535/0.260608.0617",
-      "DOI": "doi:10.48324/dandi.001535/0.250714.1218"
-    }
+  "EthicsApprovals": [
+    "Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (pmc_html:PMC11932800 (doi:10.1016/j.cell.2025.02.001))"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Cite DANDI dandiset 001535 (doi:10.48324/dandi.001535/0.260608.0617) and Natraj N, et al. Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control. Cell 2025. doi:10.1016/j.cell.2025.02.001."
 }

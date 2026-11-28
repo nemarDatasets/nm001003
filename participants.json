@@ -1,0 +1,16 @@
+{
+  "age": {
+    "Description": "Age as stored in the source NWB file (ISO 8601 duration P38Y).",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Sex as stored in the source NWB file.",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "species": {
+    "Description": "Species."
+  }
+}

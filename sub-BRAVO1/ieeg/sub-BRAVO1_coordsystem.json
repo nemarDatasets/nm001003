@@ -1,5 +1,5 @@
 {
   "iEEGCoordinateSystem": "Other",
   "iEEGCoordinateUnits": "n/a",
-  "iEEGCoordinateSystemDescription": "Electrode coordinates are not provided in the source release."
+  "iEEGCoordinateSystemDescription": "The source files store no electrode coordinates; x, y, z in electrodes.tsv are n/a."
 }

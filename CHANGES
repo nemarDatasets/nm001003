@@ -1,2 +1,6 @@
+1.1.0 2026-11-28
+  - Relabelled as a derivative dataset: the data are neural features (high-gamma amplitude and low-frequency potentials at 100 Hz) computed by the original authors, not raw voltage.
+  - Replaced the four BrainVision runs, which had concatenated variable-length trials into "continuous" recordings, with the unmodified DANDI NWB file (byte-identical; trials stay separate).
+  - Authors: removed the funder (NIH) from the author list. Sidecars: removed unsupported defaults; unknown fields are n/a.
 1.0.0 2026-11-26
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).

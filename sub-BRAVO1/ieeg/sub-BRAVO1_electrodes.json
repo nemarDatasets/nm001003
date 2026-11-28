@@ -1,0 +1,5 @@
+{
+  "name": {
+    "Description": "Placeholder contact label. The source record states a 128 channel ECoG grid over contralateral sensorimotor cortex but gives no contact names, order or positions; these rows exist only because BIDS requires an electrodes file."
+  }
+}

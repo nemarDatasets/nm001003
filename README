@@ -1,13 +1,32 @@
 # Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control
 
-BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+## What this dataset is
+This is a DERIVATIVE dataset. It does not contain raw ECoG voltage. It holds neural features computed by the original
+authors and shared on DANDI (dandiset 001535, CC-BY-4.0). The DANDI record says: "Long-term electrocorticographic (ECoG) training data during contextual brain computer interface (BCI) control in a tetraplegic human participant. The data uploaded represent long-term recordings from a 128 channel ECoG grid over contralateral sensorimotor cortex when trying to access directions in 3D space (6 axial directions plus 1 for the origin for a total of 7 directional targets). Data from individual variable length training trials from these long-term recordings have been collated and uploaded for the development and testing of novel BCI decoding architectures." and "The neural features are a combination of high gamma amplitude activity (70-150Hz) and low-frequency motor cortical potentials (<25Hz), down sampled from the original 1KhZ sampling rate to 100Hz."
 
-## Source & Attribution
+## Contents
+- One participant (sub-BRAVO1), one file: `sub-BRAVO1/ieeg/sub-BRAVO1_task-bci_ieeg.nwb`, byte-identical to the DANDI
+  asset `sub-BRAVO1/sub-BRAVO1.nwb` of version 0.260608.0617 (sha256 91f19ba780f0f72c9b0ee4304902f9c2399ec53a162599d87decfd0fc7506575).
+- 9737 separate trials. Each trial is its own NWB TimeSeries (`acquisition/trial_<n>`, "Neural features ( features X time)
+  for single trial"), 180-1109 samples long (median 520) at 100 Hz, with 256 feature columns in source unit
+  "arbitrary". Trials are NOT concatenated; there is no continuous recording in this dataset.
+- The NWB trial table (`intervals/trials`) gives, per trial, `target_id` (9 targets), `is_robot` (1886 trials) and
+  `is_virtual` (7851 trials). Its start/stop times are marked "(DUMMY)" in the source, so no events.tsv with onsets is
+  provided.
+- The source record states a 128 channel ECoG grid and two feature types (high gamma amplitude and low-frequency
+  potentials) but does not document the order of the 256 columns; channels.tsv therefore lists them as feature001-256.
+- Electrode names, positions, amplifier and reference are not in the source record (n/a). electrodes.tsv has 128
+  placeholder rows (contact001-128, coordinates n/a) only because BIDS requires the file.
 
-- **Source URL:** https://dandiarchive.org/dandiset/001535/0.260608.0617
-- **Source DOI:** 10.48324/dandi.001535/0.250714.1218
-- **License:** CC-BY-4.0
+## Conversion done for NEMAR
+None. An earlier NEMAR version (1.0.0) had concatenated trials into four "continuous" BrainVision runs typed as raw
+SEEG; that was wrong and has been replaced by the unmodified source file.
 
-## Ethics Approval
+## Source and licence
+- DANDI dandiset 001535, version 0.260608.0617, doi:10.48324/dandi.001535/0.260608.0617, CC-BY-4.0. Contributors: Natraj, Nikhilesh;
+  Ganguly, Karunesh (NIH is listed on DANDI as funder).
+- Paper: Natraj N, et al. Sampling representational plasticity of simple imagined movements across days enables
+  long-term neuroprosthetic control. Cell 2025. doi:10.1016/j.cell.2025.02.001.
 
-> Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (pmc_html:PMC11932800 (doi:10.1016/j.cell.2025.02.001))
+## Ethics
+Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (pmc_html:PMC11932800 (doi:10.1016/j.cell.2025.02.001))
