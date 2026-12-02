@@ -38,9 +38,9 @@ Approval of the research paradigm and study protocol was obtained by the Committ
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (pmc_html:PMC11932800 (doi:10.1016/j.cell.2025.02.001)).
 
 ## At a glance
 
-- 1 participant(s); task(s): bci (conversion is signal-identical; details in Conversion below).
+- 1 participant(s); task(s): bci (conversion is signal-identical; details in Conversion above).
