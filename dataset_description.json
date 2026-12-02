@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.1.0",
+  "Version": "1.1.1",
   "Authors": [
     "Natraj, Nikhilesh",
     "Ganguly, Karunesh"
@@ -21,7 +21,7 @@
   "SourceDatasets": [
     {
       "URL": "https://dandiarchive.org/dandiset/001535/0.260608.0617",
-      "DOI": "doi:10.48324/dandi.001535/0.260608.0617",
+      "DOI": "10.48324/dandi.001535/0.260608.0617",
       "Version": "0.260608.0617"
     }
   ],
