@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
-  "description": "Long-term electrocorticographic (ECoG) neural features recorded from a tetraplegic participant using a 128-channel grid over contralateral sensorimotor cortex during contextual brain-computer interface control. The participant attempted movements toward seven directional targets in 3D space. The derivative dataset contains 9737 variable-length trials of high gamma amplitude and low-frequency motor cortical potential features, downsampled to 100 Hz, in a single NWB file. It is intended for developing and testing BCI decoding architectures.",
+  "description": "This derivative dataset provides pre-computed neural features from long-term electrocorticographic (ECoG) recordings in a tetraplegic participant using a contextual brain-computer interface (BCI). Features combine high gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz) at 100 Hz from a 128-channel ECoG grid over sensorimotor cortex. The 9737 variable-length trials cover attempted movements toward directional targets in 3D space, under both robotic and virtual control. They support development and testing of BCI decoding architectures.",
+  "methods_description": "Neural features were computed by the original authors from 128-channel ECoG over contralateral sensorimotor cortex, combining high gamma amplitude (70-150 Hz) and low-frequency potentials (<25 Hz), downsampled from 1 kHz to 100 Hz. Individual variable-length training trials were collated into a single NWB file, included here byte-identical to the DANDI asset.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -12,29 +13,27 @@
   },
   "keywords": [
     {
-      "term": "ECoG"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH"
     },
     {
+      "term": "ECoG"
+    },
+    {
       "term": "neuroprosthetic control"
     },
     {
-      "term": "motor imagery"
+      "term": "imagined movement"
     },
     {
       "term": "tetraplegia"
     },
     {
-      "term": "sensorimotor cortex"
-    },
-    {
-      "term": "neural decoding"
-    },
-    {
-      "term": "high gamma"
+      "term": "motor cortex"
     }
   ],
   "related_identifiers": [
@@ -73,7 +72,7 @@
     "ieeg"
   ],
   "sizes": [
-    "4.79 GB (9 files)"
+    "9.24 GB (10 files)"
   ],
   "formats": [
     ".json",
@@ -81,6 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Neural features combine high gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled from 1 kHz to 100 Hz. The authors collated variable-length training trials into one NWB file. Each trial is a separate TimeSeries with 256 feature columns. The trial table labels targets and robot or virtual control. The NWB file is included byte-identical to the DANDI source asset.",
-  "source_hash": "17a731a2757f50de00f510a82a04db6b4c190be3957bcd42b5e494a691556692"
+  "source_hash": "a97d65c648adf2dc283eb457a72104b790da28698205ee16b2d2f39d5ab72ce7"
 }
