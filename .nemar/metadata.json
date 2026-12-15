@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
-  "description": "This derivative dataset provides pre-computed neural features from long-term electrocorticographic (ECoG) recordings in a tetraplegic participant using a contextual brain-computer interface (BCI). Features combine high gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz) at 100 Hz from a 128-channel ECoG grid over sensorimotor cortex. The 9737 variable-length trials cover attempted movements toward directional targets in 3D space, under both robotic and virtual control. They support development and testing of BCI decoding architectures.",
-  "methods_description": "Neural features were computed by the original authors from 128-channel ECoG over contralateral sensorimotor cortex, combining high gamma amplitude (70-150 Hz) and low-frequency potentials (<25 Hz), downsampled from 1 kHz to 100 Hz. Individual variable-length training trials were collated into a single NWB file, included here byte-identical to the DANDI asset.",
+  "description": "Neural feature data from long-term electrocorticographic (ECoG) recordings in a tetraplegic participant using a contextual brain-computer interface. The recordings come from a 128-channel grid over contralateral sensorimotor cortex while the participant attempted to access seven directional targets in 3D space. The dataset contains 9737 variable-length trials of high-gamma amplitude and low-frequency potential features at 100 Hz, intended for developing and testing BCI decoding architectures. It is a BIDS conversion of DANDI dandiset 001535, with the source NWB file included unmodified.",
+  "methods_description": "Features combine high-gamma amplitude activity (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled from 1 kHz to 100 Hz. They were computed from a 128-channel ECoG grid over sensorimotor cortex during robotic and virtual BCI control trials. The original authors collated the single-trial features into one NWB file.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,27 +13,36 @@
   },
   "keywords": [
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH"
+      "term": "electrocorticography"
     },
     {
-      "term": "Brain-Computer Interfaces",
+      "term": "Electrocorticography",
       "subject_scheme": "MeSH"
     },
     {
       "term": "ECoG"
     },
     {
-      "term": "neuroprosthetic control"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "imagined movement"
+      "term": "neuroprosthetics"
+    },
+    {
+      "term": "motor imagery"
     },
     {
       "term": "tetraplegia"
     },
     {
-      "term": "motor cortex"
+      "term": "sensorimotor cortex"
+    },
+    {
+      "term": "neural decoding"
+    },
+    {
+      "term": "high gamma"
     }
   ],
   "related_identifiers": [
@@ -80,5 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a97d65c648adf2dc283eb457a72104b790da28698205ee16b2d2f39d5ab72ce7"
+  "source_hash": "f74db63cb7827f91c2e3b0da311011a0c4c2e2d4bb5dbe71b638a27d751f1102"
 }
