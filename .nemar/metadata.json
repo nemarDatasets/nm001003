@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
-  "description": "Neural feature data from long-term electrocorticographic (ECoG) recordings in a tetraplegic participant using a contextual brain-computer interface. The recordings come from a 128-channel grid over contralateral sensorimotor cortex while the participant attempted to access seven directional targets in 3D space. The dataset contains 9737 variable-length trials of high-gamma amplitude and low-frequency potential features at 100 Hz, intended for developing and testing BCI decoding architectures. It is a BIDS conversion of DANDI dandiset 001535; the source trial arrays and relative within-trial timestamps are preserved, while absolute timestamp metadata is set to the synthetic 1900-01-01 epoch.",
-  "methods_description": "Features combine high-gamma amplitude activity (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled from 1 kHz to 100 Hz. They were computed from a 128-channel ECoG grid over sensorimotor cortex during robotic and virtual BCI control trials. The original authors collated the single-trial features into one NWB file.",
+  "description": "Derivative dataset of neural features from an ECoG-based brain-computer interface study in a participant enrolled in the BRAVO clinical trial. It contains 9,737 trials of 256 feature channels (high-gamma amplitude and low-frequency motor cortical potentials) at 100 Hz, recorded during imagined-movement control of virtual and robotic effectors across days. It is repackaged in BIDS/NWB format from DANDI dandiset 001535.",
+  "methods_description": "Neural features combine high-gamma amplitude activity (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled from 1 kHz to 100 Hz by the original authors. Each trial is stored as a separate NWB TimeSeries with 9 target classes, covering virtual and robotic control trials. Calendar dates were replaced with a synthetic epoch.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -12,18 +12,15 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH"
-    },
-    {
       "term": "ECoG"
     },
     {
+      "term": "iEEG"
+    },
+    {
       "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "neuroprosthetics"
@@ -32,16 +29,7 @@
       "term": "motor imagery"
     },
     {
-      "term": "tetraplegia"
-    },
-    {
-      "term": "sensorimotor cortex"
-    },
-    {
-      "term": "neural decoding"
-    },
-    {
-      "term": "high gamma"
+      "term": "neural plasticity"
     }
   ],
   "related_identifiers": [
@@ -80,13 +68,14 @@
     "ieeg"
   ],
   "sizes": [
-    "9.24 GB (10 files)"
+    "13.68 GB (11 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".nwb",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f74db63cb7827f91c2e3b0da311011a0c4c2e2d4bb5dbe71b638a27d751f1102"
+  "source_hash": "d5396c62c7c307d10fae09ef0cb2ce7398dfdfd03d46011bbf03ff4aa1874eb9"
 }
