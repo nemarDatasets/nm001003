@@ -2,13 +2,12 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
-  "description": "Neural feature data from long-term electrocorticographic (ECoG) recordings in a tetraplegic participant using a contextual brain-computer interface. The recordings come from a 128-channel grid over contralateral sensorimotor cortex while the participant attempted to access seven directional targets in 3D space. The dataset contains 9737 variable-length trials of high-gamma amplitude and low-frequency potential features at 100 Hz, intended for developing and testing BCI decoding architectures. It is a BIDS conversion of DANDI dandiset 001535, with the source NWB file included unmodified.",
+  "description": "Neural feature data from long-term electrocorticographic (ECoG) recordings in a tetraplegic participant using a contextual brain-computer interface. The recordings come from a 128-channel grid over contralateral sensorimotor cortex while the participant attempted to access seven directional targets in 3D space. The dataset contains 9737 variable-length trials of high-gamma amplitude and low-frequency potential features at 100 Hz, intended for developing and testing BCI decoding architectures. It is a BIDS conversion of DANDI dandiset 001535; the source trial arrays and relative within-trial timestamps are preserved, while absolute timestamp metadata is set to the synthetic 1900-01-01 epoch.",
   "methods_description": "Features combine high-gamma amplitude activity (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled from 1 kHz to 100 Hz. They were computed from a 128-channel ECoG grid over sensorimotor cortex during robotic and virtual BCI control trials. The original authors collated the single-trial features into one NWB file.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
     "Natraj, Nikhilesh": {},
-    "NIH": {},
     "Ganguly, Karunesh": {}
   },
   "keywords": [

@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.1.3",
+  "Version": "1.1.4",
   "Authors": [
     "Natraj, Nikhilesh",
     "Ganguly, Karunesh"
@@ -14,8 +14,8 @@
       "Description": "The neural features are a combination of high gamma amplitude activity (70-150Hz) and low-frequency motor cortical potentials (<25Hz), down sampled from the original 1KhZ sampling rate to 100Hz. (DANDI 001535). Variable-length training trials were collated by the authors into one NWB file."
     },
     {
-      "Name": "nemar-digestion-framework",
-      "Description": "No signal processing and no re-encoding: the NWB file published on DANDI is included byte-identical (sha256 91f19ba780f0f72c9b0ee4304902f9c2399ec53a162599d87decfd0fc7506575)."
+      "Name": "NEMAR BIDS curation",
+      "Description": "No signal processing or re-encoding was applied to the trial neural feature arrays. All 9,737 trial arrays and their relative [0, 0.01, ...] within-trial timestamps from DANDI 001535 (0.260608.0617) are preserved. session_start_time, timestamps_reference_time, and file_create_date were replaced with the synthetic epoch 1900-01-01T00:00:00.000000+00:00 to remove calendar dates; h5py verification confirmed these edits."
     }
   ],
   "SourceDatasets": [
