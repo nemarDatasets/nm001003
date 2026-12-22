@@ -21,7 +21,7 @@ The source record states a 128-channel ECoG grid and two feature types but does 
 
 An exhaustive `h5py` privacy and integrity verification of `sub-BRAVO1/ieeg/sub-BRAVO1_task-bci_ieeg.nwb` (4,773,567,412 bytes; SHA-256 `3f358ccb4b04d791d350a6e292d33803090639dda3cf608fc1c4130cd88b0cd0`) found that `file_create_date`, `session_start_time`, and `timestamps_reference_time` are all `1900-01-01T00:00:00.000000+00:00`. The full HDF5 scan across root metadata, `general/*`, `general/subject/*`, `intervals/trials`, and all `9,737` `acquisition/trial_*` groups found 0 calendar dates finer than `1900-01-01`, 0 local file paths, and 0 participant names or other direct identifiers.
 
-All `9,737` trial neural feature arrays (`256` `float32` channels per trial, `180`–`1109` samples at `100` Hz, median `520`, `5,024,120` samples total = `13.955889` h, 0 NaN/Inf trials) and relative within-trial timestamps (`t0 = 0.0` s, `dt = 0.01` s) are preserved intact. The current `HEAD` tree contains 1 `.nwb` file and 0 BrainVision files. Four BrainVision runs present in earlier commits `b0cc74b`–`4da78e8` were replaced in `3445629`; `nemar dataset screen --committed` verified 8/8 historical BrainVision headers clean with 0 identifier findings.
+All `9,737` trial neural feature arrays (`256` `float32` channels per trial, `180`–`1109` samples at `100` Hz, median `520`, `5,024,120` samples total = `13.955889` h, 0 NaN/Inf trials) and relative within-trial timestamps (`t0 = 0.0` s, `dt = 0.01` s) are preserved intact. The current release contains 1 `.nwb` file and 0 BrainVision files. Four BrainVision runs present in earlier versions `b0cc74b`–`4da78e8` were replaced in `3445629`; the automated identifier screen verified 8/8 historical BrainVision headers clean with 0 identifier findings.
 
 ## Source-preserving curation
 
@@ -63,9 +63,9 @@ Natraj, Nikhilesh, Ganguly, Karunesh. “Sampling representational plasticity of
 
 ## Ethics
 
-Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (pmc_html:PMC11932800 (doi:10.1016/j.cell.2025.02.001))
+Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (PMC11932800; doi:10.1016/j.cell.2025.02.001)
 
-## Licence and ethics status (2026-12-21)
+## Licence and ethics status (2026-12-22)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in `dataset_description.json`: Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (pmc_html:PMC11932800 (doi:10.1016/j.cell.2025.02.001)).
+- Ethics approvals recorded in `dataset_description.json`: Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (PMC11932800; doi:10.1016/j.cell.2025.02.001).

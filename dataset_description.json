@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.1.5",
+  "Version": "1.1.6",
   "Authors": [
     "Natraj, Nikhilesh",
     "Ganguly, Karunesh"
@@ -30,7 +30,7 @@
     "https://doi.org/10.1016/j.cell.2025.02.001"
   ],
   "EthicsApprovals": [
-    "Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (pmc_html:PMC11932800 (doi:10.1016/j.cell.2025.02.001))"
+    "Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (PMC11932800; doi:10.1016/j.cell.2025.02.001)"
   ],
   "HowToAcknowledge": "Cite DANDI dandiset 001535 (doi:10.48324/dandi.001535/0.260608.0617) and Natraj N, et al. Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control. Cell 2025. doi:10.1016/j.cell.2025.02.001."
 }
