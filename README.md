@@ -17,6 +17,12 @@ The NWB trial table (`intervals/trials`) gives, per trial, `target_id` (9 target
 
 The source record states a 128-channel ECoG grid and two feature types but does not document the order of the 256 columns; `channels.tsv` therefore lists them as `feature001`–`feature256`. Electrode names, positions, amplifier, and reference are not in the source record (n/a). `electrodes.tsv` has 128 placeholder rows (`contact001`–`contact128`, coordinates n/a) because BIDS requires the file.
 
+## Privacy and NWB screen evidence
+
+An exhaustive `h5py` privacy and integrity verification of `sub-BRAVO1/ieeg/sub-BRAVO1_task-bci_ieeg.nwb` (4,773,567,412 bytes; SHA-256 `3f358ccb4b04d791d350a6e292d33803090639dda3cf608fc1c4130cd88b0cd0`) found that `file_create_date`, `session_start_time`, and `timestamps_reference_time` are all `1900-01-01T00:00:00.000000+00:00`. The full HDF5 scan across root metadata, `general/*`, `general/subject/*`, `intervals/trials`, and all `9,737` `acquisition/trial_*` groups found 0 calendar dates finer than `1900-01-01`, 0 local file paths, and 0 participant names or other direct identifiers.
+
+All `9,737` trial neural feature arrays (`256` `float32` channels per trial, `180`–`1109` samples at `100` Hz, median `520`, `5,024,120` samples total = `13.955889` h, 0 NaN/Inf trials) and relative within-trial timestamps (`t0 = 0.0` s, `dt = 0.01` s) are preserved intact. The current `HEAD` tree contains 1 `.nwb` file and 0 BrainVision files. Four BrainVision runs present in earlier commits `b0cc74b`–`4da78e8` were replaced in `3445629`; `nemar dataset screen --committed` verified 8/8 historical BrainVision headers clean with 0 identifier findings.
+
 ## Source-preserving curation
 
 The NWB file preserves all `9,737` trial neural feature arrays and the relative `[0, 0.01, ...]` within-trial timestamps from DANDI `001535` (`0.260608.0617`). To remove calendar dates, `session_start_time`, `timestamps_reference_time`, and `file_create_date` were replaced with the synthetic epoch `1900-01-01T00:00:00.000000+00:00`; `h5py` verification confirmed these edits. The absolute calendar dates should therefore not be interpreted as source acquisition dates.
@@ -31,6 +37,11 @@ dataset_description.json
 participants.tsv
 participants.json
 .bidsignore
+.gitignore
+.github/workflows/
+├── bids-validation.yml
+├── pr-merge.yml
+└── version-check.yml
 .nemar/metadata.json
 sub-BRAVO1/ieeg/
 ├── sub-BRAVO1_coordsystem.json

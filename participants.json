@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant identifier."
+  },
   "age": {
     "Description": "Age as stored in the source NWB file (ISO 8601 duration P38Y).",
     "Units": "year"
