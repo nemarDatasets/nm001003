@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
-  "description": "A BIDS derivative of DANDI dandiset 001535 containing precomputed neural features from a 128-channel ECoG grid in a participant (BRAVO1) with a brain-computer interface, who imagined simple movements across days. The features combine high-gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled to 100 Hz, across 9,737 trials of robot and virtual neuroprosthetic control. Calendar dates were replaced with a synthetic epoch for privacy, and the signal data were left unmodified.",
-  "methods_description": "Neural features (256 columns: high-gamma amplitude and low-frequency potentials) were computed by the original authors from ECoG sampled at 1 kHz and downsampled to 100 Hz. Trials were stored as individual NWB TimeSeries covering 9 targets, with robot and virtual control conditions. NEMAR curation applied no signal processing and only replaced date fields with a synthetic epoch.",
+  "description": "A BIDS-formatted derivative dataset of ECoG-derived neural features from a participant in the BRAVO brain-computer interface clinical trial, who imagined simple movements to control a neuroprosthetic across many days. It contains 9,737 trials of 256 feature channels at 100 Hz, combining high-gamma amplitude and low-frequency motor cortical potentials. The data were curated from DANDI dandiset 001535 and accompany a study of representational plasticity and long-term neuroprosthetic control.",
+  "methods_description": "Neural features combine high-gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz) computed from 128-channel ECoG recorded at 1 kHz and downsampled to 100 Hz. Each trial is stored as a separate NWB TimeSeries. Trials cover 9 targets and include robot and virtual effector conditions. Calendar dates were replaced with a synthetic epoch for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,19 +22,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "iEEG"
-    },
-    {
-      "term": "neuroprosthetic control"
+      "term": "ECoG"
     },
     {
       "term": "motor imagery"
     },
     {
-      "term": "neural plasticity"
+      "term": "neuroprosthetic control"
     },
     {
-      "term": "high gamma"
+      "term": "neural plasticity"
     }
   ],
   "related_identifiers": [
@@ -82,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "36fc2cac5fb0f7da22316d0480e12a16512ae710adcaddd904746e764fa50c96"
+  "source_hash": "817039015beb95708ba00503dc6fa3aa3acb331539bb29fcc350a09589339fb7"
 }
