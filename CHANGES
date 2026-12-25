@@ -1,3 +1,6 @@
+1.1.7	2026-12-25
+  - EthicsApprovals now holds only the verbatim committee approval sentence; README.md quotes the two paper statements separately. Added .gitattributes.
+
 1.1.6	2026-12-22
   - Removed internal formatting/tooling strings from README.md, dataset_description.json, and CHANGES, and formatted all CHANGES headers with tabs.
 

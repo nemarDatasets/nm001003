@@ -37,6 +37,7 @@ dataset_description.json
 participants.tsv
 participants.json
 .bidsignore
+.gitattributes
 .gitignore
 .github/workflows/
 ├── bids-validation.yml
@@ -63,9 +64,14 @@ Natraj, Nikhilesh, Ganguly, Karunesh. “Sampling representational plasticity of
 
 ## Ethics
 
-Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (PMC11932800; doi:10.1016/j.cell.2025.02.001)
+Quoted from the paper (doi:10.1016/j.cell.2025.02.001, PMC11932800), STAR Methods, "Participants":
 
-## Licence and ethics status (2026-12-22)
+> Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco.
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in `dataset_description.json`: Approval of the research paradigm and study protocol was obtained by the Committee on Human Research and Institutional Review Boards at the University of California, San Francisco. This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149). (PMC11932800; doi:10.1016/j.cell.2025.02.001).
+Quoted from the same paper, "Additional resources":
+
+> This study was approved by the US Food and Drug Administration (FDA) under an investigational device exemption (IDE) as part of the BCI for Restoration of Arm and Voice (BRAVO) clinical trial (NCT03698149).
+
+## Licence
+
+CC-BY-4.0, matching the licence stated by the DANDI source record.
