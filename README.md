@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001003-blue)](https://doi.org/10.82901/nemar.nm001003)
+
 # Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control
 
 ## What this dataset is
