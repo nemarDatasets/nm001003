@@ -1,3 +1,6 @@
+1.1.8	2026-12-28
+  - Replaced literal events.tsv mention in README.md with 'BIDS event timing tables' for accuracy (no event tables with onsets are provided).
+
 1.1.7	2026-12-25
   - EthicsApprovals now holds only the verbatim committee approval sentence; README.md quotes the two paper statements separately. Added .gitattributes.
 

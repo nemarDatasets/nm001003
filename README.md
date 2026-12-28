@@ -13,7 +13,7 @@ This is a derivative dataset containing neural features computed by the original
 
 Each trial is its own NWB TimeSeries (`acquisition/trial_<n>`, “Neural features (features X time) for single trial”), 180–1109 samples long (median 520) at 100 Hz, with 256 feature columns in source unit `arbitrary`. Trials are not concatenated; there is no continuous recording in this dataset.
 
-The NWB trial table (`intervals/trials`) gives, per trial, `target_id` (9 targets), `is_robot` (1886 trials), and `is_virtual` (7851 trials). Its start/stop times are marked “(DUMMY)” in the source, so no `events.tsv` with onsets is provided.
+The NWB trial table (`intervals/trials`) gives, per trial, `target_id` (9 targets), `is_robot` (1886 trials), and `is_virtual` (7851 trials). Its start/stop times are marked “(DUMMY)” in the source, so no BIDS event timing tables with onsets is provided.
 
 The source record states a 128-channel ECoG grid and two feature types but does not document the order of the 256 columns; `channels.tsv` therefore lists them as `feature001`–`feature256`. Electrode names, positions, amplifier, and reference are not in the source record (n/a). `electrodes.tsv` has 128 placeholder rows (`contact001`–`contact128`, coordinates n/a) because BIDS requires the file.
 
