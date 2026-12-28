@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
-  "description": "A derivative dataset of neural features from a human ECoG brain-computer interface study of imagined arm movements. The data come from a participant in the BRAVO clinical trial who controlled a neuroprosthetic across days. The dataset contains 9,737 trials of 256 feature channels, combining high-gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz) downsampled to 100 Hz. It is shared as a single NWB file curated from DANDI dandiset 001535.",
-  "methods_description": "Neural features were computed by the original authors from a 128-channel ECoG grid recorded at 1 kHz. They combine high-gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled to 100 Hz. Each trial is stored as a separate NWB TimeSeries. Trials are labeled by target (9 targets) and by robot or virtual control. NEMAR curation applied no signal processing and replaced calendar dates in the NWB metadata with a synthetic epoch.",
+  "description": "A derivative iEEG dataset of precomputed neural features from a human electrocorticography brain-computer interface study (BRAVO clinical trial). It contains 9,737 trials of 256 feature channels at 100 Hz, combining high-gamma amplitude and low-frequency motor cortical potentials. The trials were recorded during imagined-movement control of virtual and robotic effectors across days, to study representational plasticity for long-term neuroprosthetic control.",
+  "methods_description": "Neural features combine high-gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz) from a 128-channel ECoG grid, downsampled from 1 kHz to 100 Hz. Each trial is stored as a separate NWB TimeSeries. Calendar dates were replaced with a synthetic epoch for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,9 +13,6 @@
   "keywords": [
     {
       "term": "electrocorticography"
-    },
-    {
-      "term": "iEEG"
     },
     {
       "term": "Brain-Computer Interfaces",
@@ -30,10 +27,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "representational plasticity"
+      "term": "neural plasticity"
     },
     {
-      "term": "high gamma"
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -72,7 +69,7 @@
     "ieeg"
   ],
   "sizes": [
-    "13.68 GB (11 files)"
+    "4.45 GB (2 files)"
   ],
   "formats": [
     ".json",
@@ -81,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d23cc0b8153a6283e9562b37d1a1cea565cba038ce721ac3f02fcc5a89f7a87f"
+  "source_hash": "75d4e079e6704ad604d604996316f47b964bcf99c888cf16bc05091f0e9d8fce"
 }
