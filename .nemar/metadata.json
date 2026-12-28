@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control",
-  "description": "A derivative iEEG dataset of precomputed neural features from a human electrocorticography brain-computer interface study (BRAVO clinical trial). It contains 9,737 trials of 256 feature channels at 100 Hz, combining high-gamma amplitude and low-frequency motor cortical potentials. The trials were recorded during imagined-movement control of virtual and robotic effectors across days, to study representational plasticity for long-term neuroprosthetic control.",
-  "methods_description": "Neural features combine high-gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz) from a 128-channel ECoG grid, downsampled from 1 kHz to 100 Hz. Each trial is stored as a separate NWB TimeSeries. Calendar dates were replaced with a synthetic epoch for privacy.",
+  "description": "A derivative BIDS iEEG/NWB dataset containing neural features from a 128-channel electrocorticography grid in a participant in the BRAVO brain-computer interface clinical trial. The features combine high-gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled to 100 Hz, across 9,737 trials of imagined-movement control of virtual and robotic effectors. The data support study of representational plasticity across days and long-term neuroprosthetic control.",
+  "methods_description": "Neural features were computed by the original authors from 1 kHz ECoG recordings as high-gamma amplitude (70-150 Hz) and low-frequency motor cortical potentials (<25 Hz), downsampled to 100 Hz, and collated into one NWB file of variable-length trials. NEMAR curation applied no signal processing, only replacing calendar dates with a synthetic epoch to remove identifying dates.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -12,16 +12,20 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "neuroprosthetics"
+      "term": "iEEG"
+    },
+    {
+      "term": "neuroprosthetic control"
     },
     {
       "term": "motor imagery"
@@ -30,7 +34,7 @@
       "term": "neural plasticity"
     },
     {
-      "term": "iEEG"
+      "term": "high gamma"
     }
   ],
   "related_identifiers": [
@@ -78,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "75d4e079e6704ad604d604996316f47b964bcf99c888cf16bc05091f0e9d8fce"
+  "source_hash": "bb1310715a8ba29048816d6afbff9db485dd44297dfcd18b18ccf2a3a648913c"
 }
